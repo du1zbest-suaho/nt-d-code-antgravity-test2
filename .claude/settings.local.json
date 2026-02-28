@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api repos/affaan-m/everything-claude-code/contents/ 2>/dev/null)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(ls /tmp/everything-claude-code/scripts/lib/ 2>/dev/null && cp -r /tmp/everything-claude-code/scripts/lib /mnt/d/code/antgravity/test2/.claude/scripts/ && echo \"lib done\" || echo \"no lib dir\")",
+      "Bash(node --version 2>/dev/null || echo \"Node.js not found\")",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git clone https://github.com/anthropics/skills.git /tmp/anthropics-skills 2>&1)",
+      "Bash(ls /mnt/d/code/antgravity/test2/.claude/skills/ && echo \"---\" && find /mnt/d/code/antgravity/test2/.claude/skills -name \"SKILL.md\" | wc -l && echo \"SKILL.md files found\" && echo \"---\" && cat /mnt/d/code/antgravity/test2/.claude-plugin/marketplace.json | python3 -c \"import sys,json; json.load\\(sys.stdin\\); print\\('marketplace.json: valid JSON'\\)\" && ls /mnt/d/code/antgravity/test2/.claude/SKILL-template.md)",
+      "Bash(git init && git add .claude .claude-plugin && git status)"
+    ]
+  }
+}
